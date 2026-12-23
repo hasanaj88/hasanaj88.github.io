@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vite/
+*.local
+
+# Unreviewed resume PDF: do not commit until approved.
+public/Hasan_Resume_X.pdf
