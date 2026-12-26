@@ -5,6 +5,16 @@ export const email='alza0083@algonquinlive.com';
 export type Category='Full-stack'|'Backend & security'|'Database & data'|'Mobile & web'|'Systems analysis';
 export interface Project {name:string; repo:string; category:Category; kind:string; description:string; stack:string[]; detail:string; icon:string}
 export const projects:Project[]=[
+{
+  name:'Restaurant Operations Monitoring System',
+  repo:'Restaurant-Operations-Showcase',
+  category:'Full-stack',
+  kind:'Independent software project',
+  description:'A full-stack restaurant operations prototype integrating dining room management, kitchen workflows, tip tracking and inventory monitoring.',
+  stack:['C#','.NET 10','ASP.NET Core','React','TypeScript','Tailwind CSS','REST API'],
+  detail:'Features four operational modules, package-level inventory reconciliation and centralized dashboards. All 56 automated tests passed. The public showcase includes screenshots, architecture and testing documentation. Proprietary source code remains private.',
+  icon:'code'
+},
 {name:'ACME Healthcare',repo:'ACME-Healthcare-Java-FullStack',category:'Full-stack',kind:'Academic case study · Team project',description:'Extended an enterprise healthcare system with Doctor and Procedure management, from data persistence to JSF screens.',stack:['Java','Jakarta EE','JPA','JSF','REST','JUnit'],detail:'My contributions: JPA entities, CRUD services, REST resources with role-based access, JSF controllers and API tests. Shared source is not included in the public case study.',icon:'heart'},
 {name:'HYDAT Oracle Database',repo:'HYDAT-Oracle-Database-Administration',category:'Database & data',kind:'Academic project · Individual contribution',description:'Implemented and validated Oracle access controls and logical schema recovery for Canadian hydrometric data.',stack:['Oracle','SQL','Data Pump','SQL*Loader'],detail:'Documented historical checks: 7/7 access-control tests passed and 4/4 restored object counts matched. The daily flow view returned 2,483,768 rows. Portfolio SQL is reconstructed; no shared schema or original dataset is distributed.',icon:'database'},
 {"name":"Dallas Crime Data Analysis","repo":"Dallas-Crime-Data-Analysis","category":"Database & data","kind":"Academic BI case study · Team project","description":"Explored spatial and temporal patterns in 9,966 Dallas police incident records using K-Means clustering and CRISP-DM.","stack":["RapidMiner","K-Means","CRISP-DM","Z-score","Elbow Method"],"detail":"My contribution: prepared numerical features for clustering, evaluated k = 2–10 using within-centroid distance, selected seven clusters and interpreted results through scatter plots. This documentation-only case study does not include the original team dataset or workflow files.","icon":"chart"},
